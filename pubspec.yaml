@@ -1,0 +1,14 @@
+name: library_anton
+description: Домашня бібліотека книг з Open Library API та локальним JSON-сховищем.
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  http: ^1.2.2
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.8

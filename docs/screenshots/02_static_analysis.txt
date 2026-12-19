@@ -1,0 +1,3 @@
+$ dart analyze
+Analyzing library_anton...
+No issues found!

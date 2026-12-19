@@ -1,0 +1,5 @@
+$ dart format .
+Formatted 14 files (0 changed) in 0.02 seconds.
+
+$ dart test
++20: All tests passed!
