@@ -1,5 +1,7 @@
 # Лабораторна робота 1–2. Створення консольного застосунку на Dart
 
+[![Dart checks](https://github.com/avdul2288/lab_dart/actions/workflows/dart.yml/badge.svg)](https://github.com/avdul2288/lab_dart/actions/workflows/dart.yml)
+
 > Варіант 3 — **«Домашня бібліотека книг»**. Консольний Dart-застосунок для ведення власної бібліотеки, читачів і статусів читання з Open Library API та JSON-сховищем.
 
 ## Інформація про студента
