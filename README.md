@@ -108,7 +108,7 @@ No issues found!
 
 | Форматування і тести | Статичний аналіз |
 |---|---|
-| ![Форматування та тести](docs/screenshots/01_format_and_tests.svg) | ![Статичний аналіз](docs/screenshots/02_static_analysis.svg) |
+| ![Форматування та тести](docs/screenshots/01_format_and_tests.png) | ![Статичний аналіз](docs/screenshots/02_static_analysis.png) |
 
 ## Ручна перевірка меню
 
@@ -117,24 +117,25 @@ No issues found!
 
 | Додавання та список | Пошук Open Library |
 |---|---|
-| ![Ручне додавання](docs/screenshots/03_add_and_list.svg) | ![Open Library](docs/screenshots/04_open_library.svg) |
+| ![Ручне додавання](docs/screenshots/03_add_and_list.png) | ![Open Library](docs/screenshots/04_open_library.png) |
 
 | Пошук і видалення | Фільтр і сортування |
 |---|---|
-| ![Пошук та видалення](docs/screenshots/05_search_and_delete.svg) | ![Фільтр та сортування](docs/screenshots/06_filter_and_sort.svg) |
+| ![Пошук та видалення](docs/screenshots/05_search_and_delete.png) | ![Фільтр та сортування](docs/screenshots/06_filter_and_sort.png) |
 
 | Читач і призначення книги | Повторний запуск і відновлення |
 |---|---|
-| ![Читачі](docs/screenshots/07_readers.svg) | ![Збереження JSON](docs/screenshots/08_persistence.svg) |
+| ![Читачі](docs/screenshots/07_readers.png) | ![Збереження JSON](docs/screenshots/08_persistence.png) |
 
 Також виконано реальний пошук `dart` через Open Library: застосунок отримав
 п’ять результатів API та додав обрану книгу до локального `data.json`.
 
 Помилки введення також обробляються без аварійного завершення:
 
-![Некоректне введення](docs/screenshots/09_input_errors.svg)
+![Некоректне введення](docs/screenshots/09_input_errors.png)
 
-Текстові журнали тих самих перевірок зберігаються в `docs/screenshots/` поруч із SVG-кадрами.
+Кожний PNG — рендер фактичного термінального журналу; оригінальні `.txt` і
+`.svg` зберігаються поруч у `docs/screenshots/` для прозорої перевірки.
 
 ## Тести
 
